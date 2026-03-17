@@ -3,19 +3,19 @@ const features = [
     title: "UV Protection",
     description:
       "Polarized UV400 lenses keep your pup comfortable during beach walks, sunny road trips, and every park lap in between.",
-    accent: "from-amber-200 via-orange-100 to-white",
+    accent: "from-emerald-200 via-lime-100 to-white",
   },
   {
     title: "Comfort First",
     description:
       "Soft touch frames and adjustable straps are designed to sit gently on different snouts without slipping out of place.",
-    accent: "from-rose-200 via-pink-100 to-white",
+    accent: "from-teal-200 via-emerald-100 to-white",
   },
   {
     title: "Photo-Ready Style",
     description:
       "The bold silhouette turns ordinary outings into compliment magnets, with a look that feels playful instead of costume-y.",
-    accent: "from-sky-200 via-cyan-100 to-white",
+    accent: "from-lime-200 via-green-100 to-white",
   },
 ];
 
@@ -67,7 +67,7 @@ const navLinks = [
 function Badge({ children }) {
   return (
     <span className="inline-flex items-center gap-2 rounded-full border border-white/70 bg-white/75 px-4 py-2 text-sm font-semibold tracking-[0.18em] text-stone-700 uppercase shadow-sm shadow-orange-100/60 backdrop-blur">
-      <span className="h-2 w-2 rounded-full bg-orange-500" />
+      <span className="h-2 w-2 rounded-full bg-emerald-500" />
       {children}
     </span>
   );
@@ -79,7 +79,7 @@ function SectionHeading({ eyebrow, title, body, align = "center" }) {
 
   return (
     <div className={`mx-auto flex max-w-2xl flex-col gap-4 ${alignment}`}>
-      <p className="font-sans text-xs font-bold tracking-[0.28em] text-orange-600 uppercase">
+      <p className="font-sans text-xs font-bold tracking-[0.28em] text-emerald-700 uppercase">
         {eyebrow}
       </p>
       <h2 className="font-display text-4xl leading-none text-stone-900 sm:text-5xl">
@@ -92,13 +92,13 @@ function SectionHeading({ eyebrow, title, body, align = "center" }) {
 
 function App() {
   return (
-    <div className="min-h-screen bg-[radial-gradient(circle_at_top_left,_rgba(255,197,143,0.55),_transparent_35%),radial-gradient(circle_at_top_right,_rgba(133,220,255,0.35),_transparent_30%),linear-gradient(180deg,_#fff9f3_0%,_#fffefc_45%,_#fff6ee_100%)] text-stone-900">
-      <div className="pointer-events-none fixed inset-x-0 top-0 z-0 h-64 bg-[linear-gradient(180deg,rgba(255,140,66,0.12),transparent)]" />
+    <div className="min-h-screen bg-[radial-gradient(circle_at_top_left,_rgba(160,235,193,0.45),_transparent_35%),radial-gradient(circle_at_top_right,_rgba(175,237,208,0.32),_transparent_30%),linear-gradient(180deg,_#f5fff8_0%,_#fbfffc_45%,_#eefaf2_100%)] text-stone-900">
+      <div className="pointer-events-none fixed inset-x-0 top-0 z-0 h-64 bg-[linear-gradient(180deg,rgba(37,99,64,0.1),transparent)]" />
 
       <header className="relative z-10">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-6 sm:px-8 lg:px-10">
           <a href="#" className="flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-stone-950 text-xl text-white shadow-lg shadow-orange-200/70">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-stone-950 text-xl text-white shadow-lg shadow-emerald-200/70">
               😎
             </div>
             <div>
@@ -138,7 +138,7 @@ function App() {
             <div className="space-y-6">
               <h1 className="max-w-3xl font-display text-5xl leading-[0.95] text-stone-950 sm:text-6xl lg:text-7xl">
                 Your dog deserves
-                <span className="block bg-[linear-gradient(135deg,#ff8c42_0%,#ff5f6d_35%,#f59e0b_100%)] bg-clip-text text-transparent">
+                <span className="block bg-[linear-gradient(135deg,#166534_0%,#10b981_42%,#84cc16_100%)] bg-clip-text text-transparent">
                   to look this cool.
                 </span>
               </h1>
@@ -159,7 +159,7 @@ function App() {
               </a>
               <a
                 href="#features"
-                className="rounded-full border border-stone-300 bg-white/80 px-7 py-4 text-center text-sm font-semibold tracking-wide text-stone-800 transition hover:-translate-y-0.5 hover:border-orange-300 hover:bg-orange-50"
+                className="rounded-full border border-stone-300 bg-white/80 px-7 py-4 text-center text-sm font-semibold tracking-wide text-stone-800 transition hover:-translate-y-0.5 hover:border-emerald-300 hover:bg-emerald-50"
               >
                 Learn More
               </a>
@@ -188,18 +188,18 @@ function App() {
           </div>
 
           <div className="relative">
-            <div className="absolute -left-8 -top-8 h-32 w-32 rounded-full bg-orange-300/45 blur-3xl" />
-            <div className="absolute -bottom-8 right-0 h-40 w-40 rounded-full bg-sky-300/35 blur-3xl" />
+            <div className="absolute -left-8 -top-8 h-32 w-32 rounded-full bg-emerald-300/40 blur-3xl" />
+            <div className="absolute -bottom-8 right-0 h-40 w-40 rounded-full bg-lime-300/35 blur-3xl" />
 
-            <div className="relative overflow-hidden rounded-[2rem] border border-white/70 bg-white/60 p-3 shadow-[0_30px_90px_rgba(117,63,23,0.18)] backdrop-blur">
-              <div className="relative overflow-hidden rounded-[1.6rem] bg-[linear-gradient(160deg,#ffe2cb_0%,#fff5ec_50%,#dcf2ff_100%)]">
+            <div className="relative overflow-hidden rounded-[2rem] border border-white/70 bg-white/60 p-3 shadow-[0_30px_90px_rgba(40,84,52,0.18)] backdrop-blur">
+              <div className="relative overflow-hidden rounded-[1.6rem] bg-[linear-gradient(160deg,#dff8e7_0%,#f4fff7_50%,#e3f7dd_100%)]">
                 <img
                   src="https://images.unsplash.com/photo-1661340583744-6d9e843aa363?auto=format&fit=crop&w=1200&q=80"
                   alt="Dog wearing sunglasses"
                   className="aspect-[4/4.35] w-full object-cover"
                 />
                 <div className="absolute inset-x-0 bottom-0 bg-[linear-gradient(180deg,transparent,rgba(34,24,20,0.8))] p-6 text-white">
-                  <p className="text-xs font-semibold tracking-[0.24em] uppercase text-orange-200">
+                  <p className="text-xs font-semibold tracking-[0.24em] uppercase text-emerald-200">
                     Signature drop
                   </p>
                   <div className="mt-3 flex items-end justify-between gap-4">
@@ -234,7 +234,7 @@ function App() {
             {features.map((feature) => (
               <article
                 key={feature.title}
-                className="group overflow-hidden rounded-[2rem] border border-white/70 bg-white/85 shadow-[0_24px_70px_rgba(121,74,35,0.09)] transition hover:-translate-y-1 hover:shadow-[0_28px_80px_rgba(121,74,35,0.14)]"
+                className="group overflow-hidden rounded-[2rem] border border-white/70 bg-white/85 shadow-[0_24px_70px_rgba(48,95,60,0.09)] transition hover:-translate-y-1 hover:shadow-[0_28px_80px_rgba(48,95,60,0.14)]"
               >
                 <div
                   className={`h-40 bg-gradient-to-br ${feature.accent} p-6`}
@@ -279,7 +279,7 @@ function App() {
                 />
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,transparent,rgba(19,13,10,0.82))]" />
                 <div className="absolute inset-x-0 bottom-0 p-6 text-white">
-                  <p className="text-xs font-semibold tracking-[0.24em] uppercase text-orange-200">
+            <p className="text-xs font-semibold tracking-[0.24em] uppercase text-emerald-200">
                     Gallery pick
                   </p>
                   <p className="mt-3 font-display text-3xl">{item.title}</p>
@@ -303,9 +303,9 @@ function App() {
             {testimonials.map((item, index) => (
               <article
                 key={item.name}
-                className="rounded-[2rem] border border-orange-100 bg-[linear-gradient(180deg,rgba(255,255,255,0.95),rgba(255,247,240,0.95))] p-7 shadow-[0_24px_60px_rgba(128,83,46,0.08)]"
+                className="rounded-[2rem] border border-emerald-100 bg-[linear-gradient(180deg,rgba(255,255,255,0.95),rgba(242,252,245,0.95))] p-7 shadow-[0_24px_60px_rgba(69,112,82,0.08)]"
               >
-                <div className="mb-6 flex gap-2 text-orange-500">
+                <div className="mb-6 flex gap-2 text-emerald-600">
                   {Array.from({ length: 5 }).map((_, star) => (
                     <span key={star}>★</span>
                   ))}
@@ -314,7 +314,7 @@ function App() {
                   “{item.quote}”
                 </p>
                 <div className="mt-8 flex items-center gap-4">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[linear-gradient(135deg,#ff8c42,#fb7185)] font-semibold text-white">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[linear-gradient(135deg,#166534,#10b981)] font-semibold text-white">
                     {index + 1}
                   </div>
                   <div>
@@ -328,7 +328,7 @@ function App() {
         </section>
 
         <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10">
-          <div className="overflow-hidden rounded-[2.5rem] bg-[linear-gradient(135deg,#17120f_0%,#2f2118_28%,#ff7b39_72%,#ff5f6d_100%)] px-6 py-12 text-white shadow-[0_35px_110px_rgba(97,48,18,0.28)] sm:px-10 lg:px-14 lg:py-16">
+          <div className="overflow-hidden rounded-[2.5rem] bg-[linear-gradient(135deg,#102117_0%,#1f4d31_28%,#2f855a_72%,#84cc16_100%)] px-6 py-12 text-white shadow-[0_35px_110px_rgba(40,82,49,0.28)] sm:px-10 lg:px-14 lg:py-16">
             <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
               <div className="space-y-6">
                 <p className="text-xs font-semibold tracking-[0.28em] uppercase text-orange-100/80">
@@ -346,7 +346,7 @@ function App() {
               <div className="flex flex-col gap-4 sm:flex-row lg:justify-end">
                 <a
                   href="#shop"
-                  className="rounded-full bg-white px-7 py-4 text-center text-sm font-semibold tracking-wide text-stone-950 transition hover:-translate-y-0.5 hover:bg-orange-50"
+                  className="rounded-full bg-white px-7 py-4 text-center text-sm font-semibold tracking-wide text-stone-950 transition hover:-translate-y-0.5 hover:bg-emerald-50"
                 >
                   Shop Now
                 </a>
